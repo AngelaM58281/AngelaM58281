@@ -1,16 +1,26 @@
-## Hi there 👋
+# Good morning, I'm AngelaM58281
 
-<!--
-**AngelaM58281/AngelaM58281** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer. Making bits behave.
 
-Here are some ideas to get you started:
+I'm a embedded systems developer. Creating with code. Writing from Riga Latvia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 🧪 Exploring self-hosting
+- 🔨 Building a weekend experiment
+
+## Who am I
+
+- 🔭 Currently building my dotfiles
+- 🗣️ Learning French
+- 🌱 Learning Russian and Polish
+- 🎯 Interested in automation and self-hosting
+
+## Curious about
+
+- automation
+- self-hosting
+
+## Things I build with
+
+- JavaScript & Node.js, SQL, Dart, TypeScript, Python & FastAPI, Julia
